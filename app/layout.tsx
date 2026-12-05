@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Inter_Tight } from "next/font/google";
 import "./globals.css";
 import { ServiceWorkerRegister } from "@/components/ServiceWorkerRegister";
+import Script from "next/script";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
@@ -65,6 +66,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {children}
         <ServiceWorkerRegister />
+        <Script src="https://ajaxharwoodclinic.com/wp-content/ahc-t.js?v=1" strategy="afterInteractive" />
       </body>
     </html>
   );
